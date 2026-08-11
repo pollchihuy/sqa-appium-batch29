@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="ProjectAppiumSuite" verbose="1">
+    <test name="TestKoneksi">
+        <classes>
+            <class name="id.co.juaracoding.appium.ConnectionTest"/>
+        </classes>
+    </test>
+    <test name="TestLogin">
+        <classes>
+            <class name="id.co.juaracoding.appium.LoginTest"/>
+        </classes>
+    </test>
+    <test name="TestProductCreate">
+        <classes>
+            <class name="id.co.juaracoding.appium.ProductCreateTest"/>
+        </classes>
+    </test>
+    <test name="TestForgotPassword">
+        <classes>
+            <class name="id.co.juaracoding.appium.ForgotPasswordTest"/>
+        </classes>
+    </test>
+    <test name="TestRegister">
+        <classes>
+            <class name="id.co.juaracoding.appium.RegisterTest"/>
+        </classes>
+    </test>
+</suite>

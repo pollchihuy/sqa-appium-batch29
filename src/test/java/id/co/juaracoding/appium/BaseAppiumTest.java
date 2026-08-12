@@ -206,7 +206,7 @@ public class BaseAppiumTest {
         }
     }
 
-    private void isi(WebElement element, String value) {
+    protected void isi(WebElement element, String value) {
         element.click();
         try {
             element.clear();
